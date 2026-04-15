@@ -1,0 +1,15 @@
+#baseDiv {
+    border:2px solid;
+    padding: 15px;
+    width: 50%;
+    margin: 50px auto;
+}
+
+#holdDiv {
+    display:flex;
+    border:2px solid;
+    padding: 15px;
+    width: 50%;
+    margin: 50px auto;
+    gap:20px;
+}
